@@ -991,6 +991,9 @@ All projects in this account are maintained for MediaPortal 1.39. Ready-to-insta
 - [![MP-Xtreme](https://img.shields.io/badge/MP-Xtreme-blue?logo=windows&logoColor=white)](https://github.com/gheitmann/Xtreme)
 - [![MP-XtremeExtensionPack](https://img.shields.io/badge/MP-XtremeExtensionPack-blue?logo=windows&logoColor=white)](https://github.com/gheitmann/XtremeExtensionPack)
 
+- [![MP-aMPed](https://img.shields.io/badge/MP-aMPed-blue?logo=windows&logoColor=white)](https://github.com/gheitmann/aMPed)
+- [![MP-TITANIUS](https://img.shields.io/badge/MP-TITANIUS-blue?logo=windows&logoColor=white)](https://github.com/gheitmann/Titanius)
+
 ## Packages
 
 ### SubtitleDownloader
