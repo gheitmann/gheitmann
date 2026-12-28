@@ -966,34 +966,214 @@ All projects in this account are maintained for MediaPortal 1.39. Ready-to-insta
 
 ## Skins
 
-- [![MP-Apollo](https://img.shields.io/badge/MP-Apollo-blue?logo=windows&logoColor=white)](https://github.com/gheitmann/Apollo)
-- [![MP-Ares](https://img.shields.io/badge/MP-Ares-blue?logo=windows&logoColor=white)](https://github.com/gheitmann/Ares)
-- [![MP-Athena](https://img.shields.io/badge/MP-Athena-blue?logo=windows&logoColor=white)](https://github.com/gheitmann/Athena)
-- [![MP-Avallanche](https://img.shields.io/badge/MP-Avallanche-blue?logo=windows&logoColor=white)](https://github.com/gheitmann/Avallanche)
-- [![MP-Avalon](https://img.shields.io/badge/MP-Avalon-blue?logo=windows&logoColor=white)](https://github.com/gheitmann/Avalon)
-- [![MP-Backdrop](https://img.shields.io/badge/MP-Backdrop-blue?logo=windows&logoColor=white)](https://github.com/gheitmann/Backdrop)
-- [![MP-BlackGlass](https://img.shields.io/badge/MP-BlackGlass-blue?logo=windows&logoColor=white)](https://github.com/gheitmann/BlackGlass)
-- [![MP-BlackGlassHD](https://img.shields.io/badge/MP-BlackGlassHD-blue?logo=windows&logoColor=white)](https://github.com/gheitmann/BlackGlassHD)
-- [![MP-BlackGlassNova](https://img.shields.io/badge/MP-BlackGlassNova-blue?logo=windows&logoColor=white)](https://github.com/gheitmann/BlackGlassNova)
-- [![MP-BlackGlassNovaHD](https://img.shields.io/badge/MP-BlackGlassNovaHD-blue?logo=windows&logoColor=white)](https://github.com/gheitmann/BlackGlassNovaHD)
-- [![MP-BlackWhite1080](https://img.shields.io/badge/MP-BlackWhite1080-blue?logo=windows&logoColor=white)](https://github.com/gheitmann/BlackWhite1080)
-- [![MP-CLR](https://img.shields.io/badge/MP-CLR-blue?logo=windows&logoColor=white)](https://github.com/gheitmann/CLR)
-- [![MP-Fidelity](https://img.shields.io/badge/MP-Fidelity-blue?logo=windows&logoColor=white)](https://github.com/gheitmann/Fidelity)
-- [![MP-Frames](https://img.shields.io/badge/MP-Frames-blue?logo=windows&logoColor=white)](https://github.com/gheitmann/Frames)
-- [![MP-Maya](https://img.shields.io/badge/MP-Maya-blue?logo=windows&logoColor=white)](https://github.com/gheitmann/Maya)
-- [![MP-Mustayaluca](https://img.shields.io/badge/MP-Mustayaluca-blue?logo=windows&logoColor=white)](https://github.com/gheitmann/Mustayaluca)
-- [![MP-Reflex](https://img.shields.io/badge/MP-Reflex-blue?logo=windows&logoColor=white)](https://github.com/gheitmann/Reflex)
-- [![MP-StreamedMP](https://img.shields.io/badge/MP-StreamedMP-blue?logo=windows&logoColor=white)](https://github.com/gheitmann/StreamedMP)
-- [![MP-StreamedMPMOD](https://img.shields.io/badge/MP-StreamedMPMOD-blue?logo=windows&logoColor=white)](https://github.com/gheitmann/StreamedMPMOD)
-- [![MP-TitanExtended](https://img.shields.io/badge/MP-TitanExtended-blue?logo=windows&logoColor=white)](https://github.com/gheitmann/TitanExtended)
-- [![MP-Xface](https://img.shields.io/badge/MP-Xface-blue?logo=windows&logoColor=white)](https://github.com/gheitmann/Xface)
-- [![MP-XFactor](https://img.shields.io/badge/MP-XFactor-blue?logo=windows&logoColor=white)](https://github.com/gheitmann/XFactor)
-- [![MP-Xtreme](https://img.shields.io/badge/MP-Xtreme-blue?logo=windows&logoColor=white)](https://github.com/gheitmann/Xtreme)
-- [![MP-XtremeExtensionPack](https://img.shields.io/badge/MP-XtremeExtensionPack-blue?logo=windows&logoColor=white)](https://github.com/gheitmann/XtremeExtensionPack)
+### aMPed
 
-- [![MP-aMPed](https://img.shields.io/badge/MP-aMPed-blue?logo=windows&logoColor=white)](https://github.com/gheitmann/aMPed)
-- [![MP-TITANIUS](https://img.shields.io/badge/MP-TITANIUS-blue?logo=windows&logoColor=white)](https://github.com/gheitmann/Titanius)
+[![MediaPortal 1.39](https://img.shields.io/badge/MediaPortal-1.39-blue?logo=windows&logoColor=white)](https://github.com/gheitmann/aMPed/releases)
+[![GitHub release (latest SemVer including pre-releases)](https://img.shields.io/github/v/release/gheitmann/aMPed?include_prereleases)](https://github.com/gheitmann/aMPed/releases)
+[![GitHub release (latest by date including pre-releases)](https://img.shields.io/github/downloads-pre/gheitmann/aMPed/latest/total?label=release@downloads)](https://github.com/gheitmann/aMPed/releases)
+[![GitHub Issues](https://img.shields.io/github/issues/gheitmann/aMPed)](https://github.com/gheitmann/aMPed/issues)
+[![GitHub Pull Requests](https://img.shields.io/github/issues-pr/gheitmann/aMPed)](https://github.com/gheitmann/aMPed/pulls)
 
+### Apollo
+
+[![MediaPortal 1.39](https://img.shields.io/badge/MediaPortal-1.39-blue?logo=windows&logoColor=white)](https://github.com/gheitmann/Apollo/releases)
+[![GitHub release (latest SemVer including pre-releases)](https://img.shields.io/github/v/release/gheitmann/Apollo?include_prereleases)](https://github.com/gheitmann/Apollo/releases)
+[![GitHub release (latest by date including pre-releases)](https://img.shields.io/github/downloads-pre/gheitmann/Apollo/latest/total?label=release@downloads)](https://github.com/gheitmann/Apollo/releases)
+[![GitHub Issues](https://img.shields.io/github/issues/gheitmann/Apollo)](https://github.com/gheitmann/Apollo/issues)
+[![GitHub Pull Requests](https://img.shields.io/github/issues-pr/gheitmann/Apollo)](https://github.com/gheitmann/Apollo/pulls)
+
+### Ares
+
+[![MediaPortal 1.39](https://img.shields.io/badge/MediaPortal-1.39-blue?logo=windows&logoColor=white)](https://github.com/gheitmann/Ares/releases)
+[![GitHub release (latest SemVer including pre-releases)](https://img.shields.io/github/v/release/gheitmann/Ares?include_prereleases)](https://github.com/gheitmann/Ares/releases)
+[![GitHub release (latest by date including pre-releases)](https://img.shields.io/github/downloads-pre/gheitmann/Ares/latest/total?label=release@downloads)](https://github.com/gheitmann/Ares/releases)
+[![GitHub Issues](https://img.shields.io/github/issues/gheitmann/Ares)](https://github.com/gheitmann/Ares/issues)
+[![GitHub Pull Requests](https://img.shields.io/github/issues-pr/gheitmann/Ares)](https://github.com/gheitmann/Ares/pulls)
+
+### Athena
+
+[![MediaPortal 1.39](https://img.shields.io/badge/MediaPortal-1.39-blue?logo=windows&logoColor=white)](https://github.com/gheitmann/Athena/releases)
+[![GitHub release (latest SemVer including pre-releases)](https://img.shields.io/github/v/release/gheitmann/Athena?include_prereleases)](https://github.com/gheitmann/Athena/releases)
+[![GitHub release (latest by date including pre-releases)](https://img.shields.io/github/downloads-pre/gheitmann/Athena/latest/total?label=release@downloads)](https://github.com/gheitmann/Athena/releases)
+[![GitHub Issues](https://img.shields.io/github/issues/gheitmann/Athena)](https://github.com/gheitmann/Athena/issues)
+[![GitHub Pull Requests](https://img.shields.io/github/issues-pr/gheitmann/Athena)](https://github.com/gheitmann/Athena/pulls)
+
+### Avallanche
+
+[![MediaPortal 1.39](https://img.shields.io/badge/MediaPortal-1.39-blue?logo=windows&logoColor=white)](https://github.com/gheitmann/Avallanche/releases)
+[![GitHub release (latest SemVer including pre-releases)](https://img.shields.io/github/v/release/gheitmann/Avallanche?include_prereleases)](https://github.com/gheitmann/Avallanche/releases)
+[![GitHub release (latest by date including pre-releases)](https://img.shields.io/github/downloads-pre/gheitmann/Avallanche/latest/total?label=release@downloads)](https://github.com/gheitmann/Avallanche/releases)
+[![GitHub Issues](https://img.shields.io/github/issues/gheitmann/Avallanche)](https://github.com/gheitmann/Avallanche/issues)
+[![GitHub Pull Requests](https://img.shields.io/github/issues-pr/gheitmann/Avallanche)](https://github.com/gheitmann/Avallanche/pulls)
+
+### Avalon
+
+[![MediaPortal 1.39](https://img.shields.io/badge/MediaPortal-1.39-blue?logo=windows&logoColor=white)](https://github.com/gheitmann/Avalon/releases)
+[![GitHub release (latest SemVer including pre-releases)](https://img.shields.io/github/v/release/gheitmann/Avalon?include_prereleases)](https://github.com/gheitmann/Avalon/releases)
+[![GitHub release (latest by date including pre-releases)](https://img.shields.io/github/downloads-pre/gheitmann/Avalon/latest/total?label=release@downloads)](https://github.com/gheitmann/Avalon/releases)
+[![GitHub Issues](https://img.shields.io/github/issues/gheitmann/Avalon)](https://github.com/gheitmann/Avalon/issues)
+[![GitHub Pull Requests](https://img.shields.io/github/issues-pr/gheitmann/Avalon)](https://github.com/gheitmann/Avalon/pulls)
+
+### Backdrop
+
+[![MediaPortal 1.39](https://img.shields.io/badge/MediaPortal-1.39-blue?logo=windows&logoColor=white)](https://github.com/gheitmann/Backdrop/releases)
+[![GitHub](https://img.shields.io/github/license/gheitmann/Backdrop?color=blue)](https://github.com/gheitmann/Backdrop/blob/main/LICENSE)
+[![GitHub release (latest SemVer including pre-releases)](https://img.shields.io/github/v/release/gheitmann/Backdrop?include_prereleases)](https://github.com/gheitmann/Backdrop/releases)
+[![GitHub release (latest by date including pre-releases)](https://img.shields.io/github/downloads-pre/gheitmann/Backdrop/latest/total?label=release@downloads)](https://github.com/gheitmann/Backdrop/releases)
+[![GitHub Issues](https://img.shields.io/github/issues/gheitmann/Backdrop)](https://github.com/gheitmann/Backdrop/issues)
+[![GitHub Pull Requests](https://img.shields.io/github/issues-pr/gheitmann/Backdrop)](https://github.com/gheitmann/Backdrop/pulls)
+
+### BlackGlass
+
+[![MediaPortal 1.39](https://img.shields.io/badge/MediaPortal-1.39-blue?logo=windows&logoColor=white)](https://github.com/gheitmann/BlackGlass/releases)
+[![GitHub release (latest SemVer including pre-releases)](https://img.shields.io/github/v/release/gheitmann/BlackGlass?include_prereleases)](https://github.com/gheitmann/BlackGlass/releases)
+[![GitHub release (latest by date including pre-releases)](https://img.shields.io/github/downloads-pre/gheitmann/BlackGlass/latest/total?label=release@downloads)](https://github.com/gheitmann/BlackGlass/releases)
+[![GitHub Issues](https://img.shields.io/github/issues/gheitmann/BlackGlass)](https://github.com/gheitmann/BlackGlass/issues)
+[![GitHub Pull Requests](https://img.shields.io/github/issues-pr/gheitmann/BlackGlass)](https://github.com/gheitmann/BlackGlass/pulls)
+
+### BlackGlassHD
+
+[![MediaPortal 1.39](https://img.shields.io/badge/MediaPortal-1.39-blue?logo=windows&logoColor=white)](https://github.com/gheitmann/BlackGlassHD/releases)
+[![GitHub release (latest SemVer including pre-releases)](https://img.shields.io/github/v/release/gheitmann/BlackGlassHD?include_prereleases)](https://github.com/gheitmann/BlackGlassHD/releases)
+[![GitHub release (latest by date including pre-releases)](https://img.shields.io/github/downloads-pre/gheitmann/BlackGlassHD/latest/total?label=release@downloads)](https://github.com/gheitmann/BlackGlassHD/releases)
+[![GitHub Issues](https://img.shields.io/github/issues/gheitmann/BlackGlassHD)](https://github.com/gheitmann/BlackGlassHD/issues)
+[![GitHub Pull Requests](https://img.shields.io/github/issues-pr/gheitmann/BlackGlassHD)](https://github.com/gheitmann/BlackGlassHD/pulls)
+
+### BlackGlassNova
+
+[![MediaPortal 1.39](https://img.shields.io/badge/MediaPortal-1.39-blue?logo=windows&logoColor=white)](https://github.com/gheitmann/BlackGlassNova/releases)
+[![GitHub release (latest SemVer including pre-releases)](https://img.shields.io/github/v/release/gheitmann/BlackGlassNova?include_prereleases)](https://github.com/gheitmann/BlackGlassNova/releases)
+[![GitHub release (latest by date including pre-releases)](https://img.shields.io/github/downloads-pre/gheitmann/BlackGlassNova/latest/total?label=release@downloads)](https://github.com/gheitmann/BlackGlassNova/releases)
+[![GitHub Issues](https://img.shields.io/github/issues/gheitmann/BlackGlassNova)](https://github.com/gheitmann/BlackGlassNova/issues)
+[![GitHub Pull Requests](https://img.shields.io/github/issues-pr/gheitmann/BlackGlassNova)](https://github.com/gheitmann/BlackGlassNova/pulls)
+
+### BlackGlassNovaHD
+
+[![MediaPortal 1.39](https://img.shields.io/badge/MediaPortal-1.39-blue?logo=windows&logoColor=white)](https://github.com/gheitmann/BlackGlassNovaHD/releases)
+[![GitHub release (latest SemVer including pre-releases)](https://img.shields.io/github/v/release/gheitmann/BlackGlassNovaHD?include_prereleases)](https://github.com/gheitmann/BlackGlassNovaHD/releases)
+[![GitHub release (latest by date including pre-releases)](https://img.shields.io/github/downloads-pre/gheitmann/BlackGlassNovaHD/latest/total?label=release@downloads)](https://github.com/gheitmann/BlackGlassNovaHD/releases)
+[![GitHub Issues](https://img.shields.io/github/issues/gheitmann/BlackGlassNovaHD)](https://github.com/gheitmann/BlackGlassNovaHD/issues)
+[![GitHub Pull Requests](https://img.shields.io/github/issues-pr/gheitmann/BlackGlassNovaHD)](https://github.com/gheitmann/BlackGlassNovaHD/pulls)
+
+### BlackWhite1080
+
+[![MediaPortal 1.39](https://img.shields.io/badge/MediaPortal-1.39-blue?logo=windows&logoColor=white)](https://github.com/gheitmann/BlackWhite1080/releases)
+[![GitHub release (latest SemVer including pre-releases)](https://img.shields.io/github/v/release/gheitmann/BlackWhite1080?include_prereleases)](https://github.com/gheitmann/BlackWhite1080/releases)
+[![GitHub release (latest by date including pre-releases)](https://img.shields.io/github/downloads-pre/gheitmann/BlackWhite1080/latest/total?label=release@downloads)](https://github.com/gheitmann/BlackWhite1080/releases)
+[![GitHub Issues](https://img.shields.io/github/issues/gheitmann/BlackWhite1080)](https://github.com/gheitmann/BlackWhite1080/issues)
+[![GitHub Pull Requests](https://img.shields.io/github/issues-pr/gheitmann/BlackWhite1080)](https://github.com/gheitmann/BlackWhite1080/pulls)
+
+### CLR
+
+[![MediaPortal 1.39](https://img.shields.io/badge/MediaPortal-1.39-blue?logo=windows&logoColor=white)](https://github.com/gheitmann/CLR/releases)
+[![GitHub release (latest SemVer including pre-releases)](https://img.shields.io/github/v/release/gheitmann/CLR?include_prereleases)](https://github.com/gheitmann/CLR/releases)
+[![GitHub release (latest by date including pre-releases)](https://img.shields.io/github/downloads-pre/gheitmann/CLR/latest/total?label=release@downloads)](https://github.com/gheitmann/CLR/releases)
+[![GitHub Issues](https://img.shields.io/github/issues/gheitmann/CLR)](https://github.com/gheitmann/CLR/issues)
+[![GitHub Pull Requests](https://img.shields.io/github/issues-pr/gheitmann/CLR)](https://github.com/gheitmann/CLR/pulls)
+
+### Fidelity
+
+[![MediaPortal 1.39](https://img.shields.io/badge/MediaPortal-1.39-blue?logo=windows&logoColor=white)](https://github.com/gheitmann/Fidelity/releases)
+[![GitHub release (latest SemVer including pre-releases)](https://img.shields.io/github/v/release/gheitmann/Fidelity?include_prereleases)](https://github.com/gheitmann/Fidelity/releases)
+[![GitHub release (latest by date including pre-releases)](https://img.shields.io/github/downloads-pre/gheitmann/Fidelity/latest/total?label=release@downloads)](https://github.com/gheitmann/Fidelity/releases)
+[![GitHub Issues](https://img.shields.io/github/issues/gheitmann/Fidelity)](https://github.com/gheitmann/Fidelity/issues)
+[![GitHub Pull Requests](https://img.shields.io/github/issues-pr/gheitmann/Fidelity)](https://github.com/gheitmann/Fidelity/pulls)
+
+### Frames
+
+[![MediaPortal 1.39](https://img.shields.io/badge/MediaPortal-1.39-blue?logo=windows&logoColor=white)](https://github.com/gheitmann/Frames/releases)
+[![GitHub release (latest SemVer including pre-releases)](https://img.shields.io/github/v/release/gheitmann/Frames?include_prereleases)](https://github.com/gheitmann/Frames/releases)
+[![GitHub release (latest by date including pre-releases)](https://img.shields.io/github/downloads-pre/gheitmann/Frames/latest/total?label=release@downloads)](https://github.com/gheitmann/Frames/releases)
+[![GitHub Issues](https://img.shields.io/github/issues/gheitmann/Frames)](https://github.com/gheitmann/Frames/issues)
+[![GitHub Pull Requests](https://img.shields.io/github/issues-pr/gheitmann/Frames)](https://github.com/gheitmann/Frames/pulls)
+
+### Maya
+
+[![MediaPortal 1.39](https://img.shields.io/badge/MediaPortal-1.39-blue?logo=windows&logoColor=white)](https://github.com/gheitmann/Maya/releases)
+[![GitHub release (latest SemVer including pre-releases)](https://img.shields.io/github/v/release/gheitmann/Maya?include_prereleases)](https://github.com/gheitmann/Maya/releases)
+[![GitHub release (latest by date including pre-releases)](https://img.shields.io/github/downloads-pre/gheitmann/Maya/latest/total?label=release@downloads)](https://github.com/gheitmann/Maya/releases)
+[![GitHub Issues](https://img.shields.io/github/issues/gheitmann/Maya)](https://github.com/gheitmann/Maya/issues)
+[![GitHub Pull Requests](https://img.shields.io/github/issues-pr/gheitmann/Maya)](https://github.com/gheitmann/Maya/pulls)
+
+### Mustayaluca
+
+[![MediaPortal 1.39](https://img.shields.io/badge/MediaPortal-1.39-blue?logo=windows&logoColor=white)](https://github.com/gheitmann/Mustayaluca/releases)
+[![GitHub release (latest SemVer including pre-releases)](https://img.shields.io/github/v/release/gheitmann/Mustayaluca?include_prereleases)](https://github.com/gheitmann/Mustayaluca/releases)
+[![GitHub release (latest by date including pre-releases)](https://img.shields.io/github/downloads-pre/gheitmann/Mustayaluca/latest/total?label=release@downloads)](https://github.com/gheitmann/Mustayaluca/releases)
+[![GitHub Issues](https://img.shields.io/github/issues/gheitmann/Mustayaluca)](https://github.com/gheitmann/Mustayaluca/issues)
+[![GitHub Pull Requests](https://img.shields.io/github/issues-pr/gheitmann/Mustayaluca)](https://github.com/gheitmann/Mustayaluca/pulls)
+
+### Reflex
+
+[![MediaPortal 1.39](https://img.shields.io/badge/MediaPortal-1.39-blue?logo=windows&logoColor=white)](https://github.com/gheitmann/Reflex/releases)
+[![GitHub release (latest SemVer including pre-releases)](https://img.shields.io/github/v/release/gheitmann/Reflex?include_prereleases)](https://github.com/gheitmann/Reflex/releases)
+[![GitHub release (latest by date including pre-releases)](https://img.shields.io/github/downloads-pre/gheitmann/Reflex/latest/total?label=release@downloads)](https://github.com/gheitmann/Reflex/releases)
+[![GitHub Issues](https://img.shields.io/github/issues/gheitmann/Reflex)](https://github.com/gheitmann/Reflex/issues)
+[![GitHub Pull Requests](https://img.shields.io/github/issues-pr/gheitmann/Reflex)](https://github.com/gheitmann/Reflex/pulls)
+
+### StreamedMP
+
+[![MediaPortal 1.39](https://img.shields.io/badge/MediaPortal-1.39-blue?logo=windows&logoColor=white)](https://github.com/gheitmann/StreamedMP/releases)
+[![GitHub release (latest SemVer including pre-releases)](https://img.shields.io/github/v/release/gheitmann/StreamedMP?include_prereleases)](https://github.com/gheitmann/StreamedMP/releases)
+[![GitHub release (latest by date including pre-releases)](https://img.shields.io/github/downloads-pre/gheitmann/StreamedMP/latest/total?label=release@downloads)](https://github.com/gheitmann/StreamedMP/releases)
+[![GitHub Issues](https://img.shields.io/github/issues/gheitmann/StreamedMP)](https://github.com/gheitmann/StreamedMP/issues)
+[![GitHub Pull Requests](https://img.shields.io/github/issues-pr/gheitmann/StreamedMP)](https://github.com/gheitmann/StreamedMP/pulls)
+
+### StreamedMPMOD
+
+[![MediaPortal 1.39](https://img.shields.io/badge/MediaPortal-1.39-blue?logo=windows&logoColor=white)](https://github.com/gheitmann/StreamedMPMOD/releases)
+[![GitHub release (latest SemVer including pre-releases)](https://img.shields.io/github/v/release/gheitmann/StreamedMPMOD?include_prereleases)](https://github.com/gheitmann/StreamedMPMOD/releases)
+[![GitHub release (latest by date including pre-releases)](https://img.shields.io/github/downloads-pre/gheitmann/StreamedMPMOD/latest/total?label=release@downloads)](https://github.com/gheitmann/StreamedMPMOD/releases)
+[![GitHub Issues](https://img.shields.io/github/issues/gheitmann/StreamedMPMOD)](https://github.com/gheitmann/StreamedMPMOD/issues)
+[![GitHub Pull Requests](https://img.shields.io/github/issues-pr/gheitmann/StreamedMPMOD)](https://github.com/gheitmann/StreamedMPMOD/pulls)
+
+### TitanExtended
+
+[![MediaPortal 1.39](https://img.shields.io/badge/MediaPortal-1.39-blue?logo=windows&logoColor=white)](https://github.com/gheitmann/TitanExtended/releases)
+[![GitHub release (latest SemVer including pre-releases)](https://img.shields.io/github/v/release/gheitmann/TitanExtended?include_prereleases)](https://github.com/gheitmann/TitanExtended/releases)
+[![GitHub release (latest by date including pre-releases)](https://img.shields.io/github/downloads-pre/gheitmann/TitanExtended/latest/total?label=release@downloads)](https://github.com/gheitmann/TitanExtended/releases)
+[![GitHub Issues](https://img.shields.io/github/issues/gheitmann/TitanExtended)](https://github.com/gheitmann/TitanExtended/issues)
+[![GitHub Pull Requests](https://img.shields.io/github/issues-pr/gheitmann/TitanExtended)](https://github.com/gheitmann/TitanExtended/pulls)
+
+### Titanius
+
+[![MediaPortal 1.39](https://img.shields.io/badge/MediaPortal-1.39-blue?logo=windows&logoColor=white)](https://github.com/gheitmann/Titanius/releases)
+[![GitHub release (latest SemVer including pre-releases)](https://img.shields.io/github/v/release/gheitmann/Titanius?include_prereleases)](https://github.com/gheitmann/Titanius/releases)
+[![GitHub release (latest by date including pre-releases)](https://img.shields.io/github/downloads-pre/gheitmann/Titanius/latest/total?label=release@downloads)](https://github.com/gheitmann/Titanius/releases)
+[![GitHub Issues](https://img.shields.io/github/issues/gheitmann/Titanius)](https://github.com/gheitmann/Titanius/issues)
+[![GitHub Pull Requests](https://img.shields.io/github/issues-pr/gheitmann/Titanius)](https://github.com/gheitmann/Titanius/pulls)
+
+### Xface
+
+[![MediaPortal 1.39](https://img.shields.io/badge/MediaPortal-1.39-blue?logo=windows&logoColor=white)](https://github.com/gheitmann/Xface/releases)
+[![GitHub release (latest SemVer including pre-releases)](https://img.shields.io/github/v/release/gheitmann/Xface?include_prereleases)](https://github.com/gheitmann/Xface/releases)
+[![GitHub release (latest by date including pre-releases)](https://img.shields.io/github/downloads-pre/gheitmann/Xface/latest/total?label=release@downloads)](https://github.com/gheitmann/Xface/releases)
+[![GitHub Issues](https://img.shields.io/github/issues/gheitmann/Xface)](https://github.com/gheitmann/Xface/issues)
+[![GitHub Pull Requests](https://img.shields.io/github/issues-pr/gheitmann/Xface)](https://github.com/gheitmann/Xface/pulls)
+
+### XFactor
+
+[![MediaPortal 1.39](https://img.shields.io/badge/MediaPortal-1.39-blue?logo=windows&logoColor=white)](https://github.com/gheitmann/XFactor/releases)
+[![GitHub release (latest SemVer including pre-releases)](https://img.shields.io/github/v/release/gheitmann/XFactor?include_prereleases)](https://github.com/gheitmann/XFactor/releases)
+[![GitHub release (latest by date including pre-releases)](https://img.shields.io/github/downloads-pre/gheitmann/XFactor/latest/total?label=release@downloads)](https://github.com/gheitmann/XFactor/releases)
+[![GitHub Issues](https://img.shields.io/github/issues/gheitmann/XFactor)](https://github.com/gheitmann/XFactor/issues)
+[![GitHub Pull Requests](https://img.shields.io/github/issues-pr/gheitmann/XFactor)](https://github.com/gheitmann/XFactor/pulls)
+
+### Xtreme
+
+[![MediaPortal 1.39](https://img.shields.io/badge/MediaPortal-1.39-blue?logo=windows&logoColor=white)](https://github.com/gheitmann/Xtreme/releases)
+[![GitHub release (latest SemVer including pre-releases)](https://img.shields.io/github/v/release/gheitmann/Xtreme?include_prereleases)](https://github.com/gheitmann/Xtreme/releases)
+[![GitHub release (latest by date including pre-releases)](https://img.shields.io/github/downloads-pre/gheitmann/Xtreme/latest/total?label=release@downloads)](https://github.com/gheitmann/Xtreme/releases)
+[![GitHub Issues](https://img.shields.io/github/issues/gheitmann/Xtreme)](https://github.com/gheitmann/Xtreme/issues)
+[![GitHub Pull Requests](https://img.shields.io/github/issues-pr/gheitmann/Xtreme)](https://github.com/gheitmann/Xtreme/pulls)
+
+### XtremeExtensionPack
+
+[![MediaPortal 1.39](https://img.shields.io/badge/MediaPortal-1.39-blue?logo=windows&logoColor=white)](https://github.com/gheitmann/XtremeExtensionPack/releases)
+[![GitHub release (latest SemVer including pre-releases)](https://img.shields.io/github/v/release/gheitmann/XtremeExtensionPack?include_prereleases)](https://github.com/gheitmann/XtremeExtensionPack/releases)
+[![GitHub release (latest by date including pre-releases)](https://img.shields.io/github/downloads-pre/gheitmann/XtremeExtensionPack/latest/total?label=release@downloads)](https://github.com/gheitmann/XtremeExtensionPack/releases)
+[![GitHub Issues](https://img.shields.io/github/issues/gheitmann/XtremeExtensionPack)](https://github.com/gheitmann/XtremeExtensionPack/issues)
+[![GitHub Pull Requests](https://img.shields.io/github/issues-pr/gheitmann/XtremeExtensionPack)](https://github.com/gheitmann/XtremeExtensionPack/pulls)
 ## Packages
 
 ### SubtitleDownloader
